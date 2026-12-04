@@ -25,7 +25,7 @@ interface OrenseScoreMetrics {
 }
 
 export function orenseScoreBandOf(score: number) {
-  if (score >= 4) return { value: 'muy-bueno', label: 'Muy bueno', color: '#14532d' } as const;
+  if (score >= 4) return { value: 'muy-bueno', label: 'Muy bueno', color: '#15803d' } as const;
   if (score >= 3.75) return { value: 'bueno', label: 'Bueno', color: '#16a34a' } as const;
   if (score >= 3.25) return { value: 'interesante', label: 'Interesante', color: '#f97316' } as const;
   return { value: 'descartado', label: 'Descartado', color: '#dc2626' } as const;
